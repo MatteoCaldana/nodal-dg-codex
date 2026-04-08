@@ -18,8 +18,8 @@ gamma = 1.4; dt = EulerDT2D(Q, gamma); tstep = 1; time = 0;
 Q = EulerLimiter2D(Q, ExactSolutionBC, time);
 
 % set up rendering
-figure(1); 
-[triplot, xplot, yplot,uplot, interpplot] = PlotField2D(N, x, y, Q(:,:,1)); drawnow; pause(.02);
+% figure(1); 
+% [triplot, xplot, yplot,uplot, interpplot] = PlotField2D(N, x, y, Q(:,:,1)); drawnow; pause(.02);
 
 rhsQ = 0*Q; resQ = 0*Q;
 
@@ -48,7 +48,7 @@ while (time<FinalTime)
   resid(tstep) = sqrt(sum(sum(sum((Q-oldQ).^2)))/(4*K*Np));
 
   % Render every 25 time steps
-  if(~mod(tstep,25))
+  if(~mod(tstep,9999999))
     timeanddt = [tstep, time, dt]
     
     subplot(2,2,1); trisurf(triplot, xplot, yplot, interpplot*Q(:,:,1)); 

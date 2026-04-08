@@ -85,7 +85,7 @@ for tstep=1:Nsteps
   % Increment time 
   time = tstep*dt;
 
-  if((tstep==1) | ~mod(tstep,100) | (tstep==Nsteps))  
+  if(false) %(tstep==1) | ~mod(tstep,100) | (tstep==Nsteps))  
      [exUx, exUy, exPR] = feval(ExactSolution, x, y, time, nu);
      
      % render data

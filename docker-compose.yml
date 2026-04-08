@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  codex:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: codex-custom
+    environment:
+      CODEX_ENV_PYTHON_VERSION: 3.12
+    volumes:
+      - .:/workspace
+    working_dir: /workspace

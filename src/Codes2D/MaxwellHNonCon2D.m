@@ -41,7 +41,7 @@ while (time<FinalTime)
    % Increment time
    time = time+dt; tstep = tstep+1;
 
-   if(~mod(tstep, 5))
+   if(~mod(tstep, 9999999))
      PlotField2D(N, x, y, Ez); 
      hold on; ha = trimesh(EToV, VX, VY); set(ha, 'Color', 'black'); hold off 
      axis([-1 1 -1 1 -1 1]); drawnow; pause(.02);
