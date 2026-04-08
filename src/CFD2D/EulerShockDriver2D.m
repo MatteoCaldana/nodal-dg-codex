@@ -64,6 +64,6 @@ BuildBCMaps2D;
 Q = feval(InitialSolution, x, y, 0);
 
 % Solve Problem
-FinalTime = 4.0;
+FinalTime = 0.5;
 [Q] = EulerShock2D(Q, FinalTime, ExactSolution, BCSolution, fluxtype); 
 

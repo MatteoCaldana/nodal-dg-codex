@@ -24,7 +24,7 @@ switch(simtype)
 %    FileName = 'cylinderCA0015.neu';
     ExactSolution   = @INScylinderIC2D;
     ExactSolutionBC = @INScylinderBC2D;
-    FinalTime = 8; nu = 1e-3;
+    FinalTime = 0.1; nu = 1e-3;
   case 'PearsonVortex'
     FileName = 'pvortex4A01.neu';
     ExactSolution   = @PearsonVortexIC2D;

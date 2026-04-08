@@ -37,6 +37,6 @@ BuildBCMaps2D
 Q = feval(InitialSolution, x, y, 0);
 
 % Solve Problem
-FinalTime = 1;
+FinalTime = 0.25;
 [Q] = Euler2D(Q, FinalTime, BCSolution); 
 
